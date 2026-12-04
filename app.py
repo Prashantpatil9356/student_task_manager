@@ -114,6 +114,14 @@ def add_student():
 
     return render_template('add_student.html')
 
+# Logout Page
+@app.route('/logout')
+def logout():
+
+    session.clear()
+
+    return redirect('/login')
+
 # All Students Page
 @app.route('/students')
 def students():
